@@ -1,0 +1,20 @@
+{
+  "name": "lab1-v21",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hello World application for laboratory work 1, variant 21",
+  "main": "src/hello.js",
+  "scripts": {
+    "start": "node src/hello.js",
+    "test": "jest --runInBand",
+    "build": "node scripts/build.cjs",
+    "ci": "node scripts/ci.cjs"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "yaml": "^2.9.1"
+  }
+}

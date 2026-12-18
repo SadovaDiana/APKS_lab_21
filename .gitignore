@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Generated output and coverage
+build/
+coverage/
+
+# Caches
+.cache/
+.jest-cache/
+.npm/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.secret
+*.pem
+*.key
+
